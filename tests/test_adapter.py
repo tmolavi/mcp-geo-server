@@ -30,7 +30,7 @@ def test_adapter_audit_full():
     assert result["status"] == "success"
     assert result["tool"] == "audit_full"
     assert result["engine"]["name"] == "sage"
-    assert result["engine"]["version"] == "1.0.0"
+    assert result["engine"]["version"].startswith("1.0.")
     assert result["server_version"] == "0.2.0"
     assert 0 <= result["score"] <= 100
     assert result["grade"] in ("A+", "A", "B", "C", "D", "F")

@@ -26,9 +26,17 @@ requires-python = ">=3.10"
 sage = [
     "sage-audit>=1.0.0"
 ]
+geo = [
+    "geo-scope>=0.3.0"
+]
+all = [
+    "sage-audit>=1.0.0",
+    "geo-scope>=0.3.0"
+]
 dev = [
     "pytest>=8.0.0",
-    "pytest-asyncio>=0.23.0"
+    "pytest-asyncio>=0.23.0",
+    "anyio>=4.0.0"
 ]
 
 [project.scripts]
