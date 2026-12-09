@@ -1,5 +1,7 @@
 # MCP GEO Server (`mcp-geo-server`)
 
+**[English](README.md) | [فارسی](README.fa.md) | [Türkçe](README.tr.md) | [Azərbaycanca](README.az.md) | [العربية](README.ar.md)**
+
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![Python Version](https://img.shields.io/badge/python-3.10%2B-blue.svg)](https://www.python.org/)
 [![MCP Specification](https://img.shields.io/badge/MCP-1.0.0-green.svg)](https://modelcontextprotocol.io)
@@ -185,6 +187,25 @@ We welcome contributions to MCP tool definitions, AI agent bindings, and transpo
 - **MAVI Integration Specs**: [`docs/mavi-methodology.md`](docs/mavi-methodology.md)
 - **Report Issues**: [GitHub Issues](https://github.com/tmolavi/mcp-geo-server/issues)
 - **Contribution Standards**: [`CONTRIBUTING.md`](CONTRIBUTING.md) and [`SECURITY.md`](SECURITY.md)
+
+---
+
+## 🤖 AI Models, APIs & Integrations
+
+`mcp-geo-server` operates primarily as a **deterministic MCP protocol adapter** over `sage-audit`, requiring **zero paid LLM API keys** for Technical SEO, JSON-LD Entity AEO, `/llms.txt` generation, and heuristic RAG chunking checks.
+
+For enhanced semantic embeddings (`embedding_backend`), you can configure:
+- **Local / Zero-Cost Embeddings:** `BAAI/bge-m3` or local Ollama embeddings.
+- **Cloud Embeddings (Optional):** OpenAI `text-embedding-3-small` / `text-embedding-3-large`, Cohere `embed-multilingual-v3.0`, or Google `text-embedding-004` via environment variables.
+
+See [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.md) for the full provider matrix, fallback design, and `.env` configuration templates.
+
+---
+
+## 📚 Related Research & Articles
+
+- **[MCP GEO Server: RAG Readiness](https://molavi.pro/notes/mcp-geo-server-rag-readiness)** — How `mcp-geo-server` connects technical SEO, entity signals, and RAG chunking readiness over Model Context Protocol.
+- **[SAGE: SEO, AEO and GEO Audit Design](https://molavi.pro/notes/sage-audit-three-pillars)** — Architectural overview of the 3-pillar evaluation engine behind `mcp-geo-server`.
 
 ---
 
