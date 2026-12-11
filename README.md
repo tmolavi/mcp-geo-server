@@ -214,3 +214,12 @@ See [`docs/MOLAVI-AI-MODEL-API-STANDARD.md`](docs/MOLAVI-AI-MODEL-API-STANDARD.m
 Developed by **Taghi Molavi** — [molavi.pro](https://molavi.pro)  
 MIT License — Copyright (c) 2026 Taghi Molavi
 
+---
+
+## Production Case Study: IVNA News (Negahe Iranian News)
+
+This repository has been deployed in production on **[IVNA (Negahe Iranian News)](https://negaheiraniannews.ir/)**, one of Iran's top 10 independent news media outlets, as part of a full-stack GEO, hybrid human + AI newsroom, and search/AI visibility turnaround:
+
+- **English Case Study:** [IVNA News Case Study — Top-10 Media & AI Answer Reference](https://molavi.pro/en/notes/ivna-news-geo-ai-newsroom-case-study)
+- **Persian Case Study (فارسی):** [مطالعه موردی ایونا (IVNA) — نگاه ایرانیان نیوز](https://molavi.pro/fa/notes/ivna-news-geo-ai-newsroom-case-study)
+- **Technical Evidence & Crawl Diagnostics:** [Molavi Pro Technical Proof](https://molavi.pro/en/proof#cases)
